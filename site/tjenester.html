@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tjenester — Norsk Baderom</title>
+  <meta name="description" content="Norsk Baderom tilbyr totalrenovering, rørleggertjenester og baderom i nybygg — alt innen baderom fra én leverandør.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-tokens.css?v=2">
+  <link rel="stylesheet" href="css/main.css?v=2">
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Norsk Baderom — til forsiden">
+        <img src="images/logo.png" class="brand-logo" alt="Norsk Baderom" width="300" height="34">
+      </a>
+      <nav class="main-nav" aria-label="Hovedmeny">
+        <a href="index.html">Hjem</a>
+        <a href="tjenester.html" aria-current="page">Tjenester</a>
+        <a href="prosjekter.html">Prosjekter</a>
+        <a href="karriere.html">Karriere</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <a href="kontakt.html" class="btn-header-cta">Bestill gratis befaring</a>
+      <button class="nav-toggle" aria-label="Åpne meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO — full-bleed cinematic -->
+    <section class="page-hero" aria-labelledby="tjenester-heading">
+      <!-- Unsplash: premium scandinavian bathroom — architectural editorial photography -->
+      <img class="page-hero-bg" src="https://images.unsplash.com/photo-1629079447777-1e605162dc8d?w=1800&h=1100&fit=crop&auto=format&q=80" alt="" loading="eager" width="1800" height="1100">
+      <div class="page-hero-scrim" aria-hidden="true"></div>
+      <div class="page-hero-inner">
+        <span class="eyebrow">Tjenester</span>
+        <h1 id="tjenester-heading">Alt innen baderom — fra én leverandør</h1>
+        <p>Velg tjenesten du trenger, eller la oss ta hele prosjektet som totalentreprenør.</p>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="section">
+      <div class="container">
+        <p class="reveal" style="font-size:var(--fs-lead);color:var(--c-ink-soft);max-width:64ch;line-height:1.75;">
+          Vi tilbyr tre kjernetjenester innenfor baderom — fra full nedriving til komplette røranlegg og baderom planlagt fra grunnen av i nybygg. Velg det som passer ditt prosjekt.
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICE ROWS -->
+    <section class="section section-sink" aria-labelledby="tjenester-liste">
+      <div class="container">
+        <h2 id="tjenester-liste" class="reveal" style="font-size:var(--fs-h2);margin-bottom:var(--space-3);">Våre tjenester</h2>
+        <div class="services-rows">
+
+          <article class="service-row reveal">
+            <div class="service-row-info">
+              <span class="eyebrow">Tjeneste 01</span>
+              <h2>Totalrenovering</h2>
+              <p>Komplett, nøkkelferdig baderom — fra riving til siste flis. Vi koordinerer alle fag og leverer et ferdig bad til fastpris.</p>
+              <a href="tjenester/totalrenovering.html" class="btn btn-primary">Les mer og bestill befaring</a>
+            </div>
+            <div class="service-row-image">
+              <!-- Unsplash: completed nordic totalrenovation -->
+              <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=900&h=506&fit=crop&auto=format&q=80"
+                   alt="Ferdigstilt totalrenovering av baderom med varm nøytral palett og oak-innredning" loading="lazy" width="900" height="506">
+            </div>
+          </article>
+
+          <article class="service-row reveal">
+            <div class="service-row-info">
+              <span class="eyebrow">Tjeneste 02</span>
+              <h2>Rørleggertjenester</h2>
+              <p>Komplett rørarbeid etter våtromsnormen. Utført av faglærte — trygt, dokumentert og samkjørt med resten av prosjektet.</p>
+              <a href="tjenester/rorleggertjenester.html" class="btn btn-primary">Les mer og bestill befaring</a>
+            </div>
+            <div class="service-row-image">
+              <!-- Unsplash: professional plumbing/fixture installation in premium scandinavian bathroom -->
+              <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=900&h=506&fit=crop&auto=format&q=80"
+                   alt="Faglært rørlegger som monterer premium baderomsutstyr" loading="lazy" width="900" height="506">
+            </div>
+          </article>
+
+          <article class="service-row reveal">
+            <div class="service-row-info">
+              <span class="eyebrow">Tjeneste 03</span>
+              <h2>Nybygg</h2>
+              <p>Baderom planlagt riktig fra grunnen av. Vi leverer komplette løsninger i nybygg og tilbygg, samkjørt med byggeprosessen.</p>
+              <a href="tjenester/nybygg.html" class="btn btn-primary">Les mer og bestill befaring</a>
+            </div>
+            <div class="service-row-image">
+              <!-- Local asset: nybygg — Nordic spa-bath, oak-plank wall, black freestanding tub.
+                   Save the source image as site/images/nybygg.jpg. Fallback below kicks in until then. -->
+              <img src="images/nybygg.jpg"
+                   onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900&h=506&fit=crop&auto=format&q=80';"
+                   alt="Nytt baderom i nybygg med oak-veggpanel og frittstående badekar" loading="lazy" width="900" height="1080">
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="cta-band" aria-labelledby="cta-tjenester">
+      <div class="cta-band-inner reveal">
+        <span class="eyebrow">Klar til å starte?</span>
+        <h2 id="cta-tjenester">Få et uforpliktende tilbud på ditt nye baderom</h2>
+        <p>Gratis befaring, skriftlig fastpris og en detaljert tidsplan før vi løfter en finger. Ingen overraskelser underveis.</p>
+        <a href="kontakt.html" class="btn btn-primary btn-lg">Bestill gratis befaring</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="images/logo.png" class="brand-logo" alt="Norsk Baderom" width="300" height="34"></a>
+        <p class="footer-blurb">Norsk Baderom leverer komplette baderomsløsninger med fokus på kvalitet, trygghet og håndverk du kan stole på — fra første befaring til ferdig bad.</p>
+        <div class="footer-contact">
+          <a href="tel:+47 51 00 00 00">+47 51 00 00 00</a>
+          <a href="mailto:post@norsk-baderom.no">post@norsk-baderom.no</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Tjenester</h3>
+        <nav class="footer-links">
+          <a href="tjenester/totalrenovering.html">Totalrenovering</a>
+          <a href="tjenester/rorleggertjenester.html">Rørleggertjenester</a>
+          <a href="tjenester/nybygg.html">Nybygg</a>
+        </nav>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Selskap</h3>
+        <nav class="footer-links">
+          <a href="prosjekter.html">Prosjekter</a>
+          <a href="karriere.html">Karriere</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2025 Norsk Baderom. Alle rettigheter forbeholdt.</p>
+      <p class="footer-legal">Org.nr. 928 472 619 — Forusbeen 14, Stavanger</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

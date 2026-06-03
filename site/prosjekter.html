@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prosjekter — Bad vi har bygget — Norsk Baderom</title>
+  <meta name="description" content="Se baderom vi har renovert og bygget i Stavanger-regionen. Bla gjennom prosjektgalleriet — totalrenovering, oppussing og nybygg.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-tokens.css?v=2">
+  <link rel="stylesheet" href="css/main.css?v=2">
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Norsk Baderom — til forsiden">
+        <img src="images/logo.png" class="brand-logo" alt="Norsk Baderom" width="300" height="34">
+      </a>
+      <nav class="main-nav" aria-label="Hovedmeny">
+        <a href="index.html">Hjem</a>
+        <a href="tjenester.html">Tjenester</a>
+        <a href="prosjekter.html" aria-current="page">Prosjekter</a>
+        <a href="karriere.html">Karriere</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <a href="kontakt.html" class="btn-header-cta">Bestill gratis befaring</a>
+      <button class="nav-toggle" aria-label="Åpne meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO — full-bleed cinematic -->
+    <section class="page-hero" aria-labelledby="prosjekter-heading">
+      <!-- Unsplash: award-winning scandinavian bathroom renovation — strongest image on the site -->
+      <img class="page-hero-bg" src="https://images.unsplash.com/photo-1629079447777-1e605162dc8d?w=1800&h=1100&fit=crop&auto=format&q=80" alt="" loading="eager" width="1800" height="1100">
+      <div class="page-hero-scrim" aria-hidden="true"></div>
+      <div class="page-hero-inner">
+        <span class="eyebrow">Prosjekter</span>
+        <h1 id="prosjekter-heading">Bad vi har bygget</h1>
+        <p>Et utvalg baderom vi har levert. Bla gjennom og se håndverket på nært hold.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <p class="reveal" style="font-size:var(--fs-lead);color:var(--c-ink-soft);max-width:60ch;line-height:1.75;margin-bottom:var(--space-8);">
+          Vi er stolte av jobbene våre. Her er noen av baderommene vi har renovert og bygget i Stavanger-regionen.
+        </p>
+
+        <!-- Project meta strip — frames the gallery as a single completed case study -->
+        <div class="project-meta reveal" role="group" aria-label="Prosjektinformasjon">
+          <div class="project-meta-item">
+            <span class="project-meta-label">Prosjekt</span>
+            <span class="project-meta-value">Hovedbad, Hillevåg</span>
+          </div>
+          <div class="project-meta-item">
+            <span class="project-meta-label">Tjeneste</span>
+            <span class="project-meta-value">Totalrenovering</span>
+          </div>
+          <div class="project-meta-item">
+            <span class="project-meta-label">Byggetid</span>
+            <span class="project-meta-value">4 uker</span>
+          </div>
+          <div class="project-meta-item">
+            <span class="project-meta-label">Levert</span>
+            <span class="project-meta-value">2025</span>
+          </div>
+        </div>
+
+        <!-- Gallery grid — single completed project shown from six perspectives.
+             Approach: not six unrelated bathrooms; one cohesive renovation seen in detail.
+             Order: wide overview → vanity → walk-in shower → tile detail → mirror & lighting → styling.
+             To be replaced with kundens egne prosjektbilder før pitch (jf. image-manifest.json). -->
+        <div class="gallery-grid reveal">
+
+          <div class="gallery-item" data-type="totalrenovering">
+            <img src="https://images.unsplash.com/photo-1629079447777-1e605162dc8d?w=700&h=900&fit=crop&auto=format&q=80"
+                 alt="Oversiktsbilde av ferdig totalrenovert nordisk baderom" loading="lazy" width="700" height="900">
+            <div class="gallery-overlay">
+              <span class="gallery-item-title">Helheten</span>
+              <span class="gallery-item-meta">Oversikt · Totalrenovering</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-type="totalrenovering">
+            <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=700&h=850&fit=crop&auto=format&q=80"
+                 alt="Flytende oak-innredning med integrert servant og naturlig lys" loading="lazy" width="700" height="850">
+            <div class="gallery-overlay">
+              <span class="gallery-item-title">Innredning</span>
+              <span class="gallery-item-meta">Detalj · Oak og servant</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-type="totalrenovering">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=700&h=900&fit=crop&auto=format&q=80"
+                 alt="Walk-in dusj med store steinfliser og regndusj" loading="lazy" width="700" height="900">
+            <div class="gallery-overlay">
+              <span class="gallery-item-title">Walk-in dusj</span>
+              <span class="gallery-item-meta">Detalj · Dusjsone</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-type="totalrenovering">
+            <!-- Local asset: save as site/images/gallery-1.jpg. Fallback: bathroom tile detail. -->
+            <img src="images/gallery-1.jpg"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1620626011761-996317b8d101?w=700&h=850&fit=crop&auto=format&q=80';"
+                 alt="Detalj av flisarbeid og overflatekvalitet i ferdigstilt baderom" loading="lazy" width="700" height="850">
+            <div class="gallery-overlay">
+              <span class="gallery-item-title">Flisarbeid</span>
+              <span class="gallery-item-meta">Detalj · Materialer</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-type="totalrenovering">
+            <!-- Local asset: save as site/images/gallery-2.jpg. Fallback: scandinavian bathroom architectural shot. -->
+            <img src="images/gallery-2.jpg"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1629079447777-1e605162dc8d?w=700&h=900&fit=crop&auto=format&q=80';"
+                 alt="Speil og nedfelt belysning over servant" loading="lazy" width="700" height="900">
+            <div class="gallery-overlay">
+              <span class="gallery-item-title">Speil og belysning</span>
+              <span class="gallery-item-meta">Detalj · Lyssetting</span>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-type="totalrenovering">
+            <!-- Local asset: save as site/images/gallery-3.jpg. Fallback: nordic bathroom shower zone. -->
+            <img src="images/gallery-3.jpg"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=700&h=900&fit=crop&auto=format&q=80';"
+                 alt="Styling og finish — tekstiler, planter og små detaljer" loading="lazy" width="700" height="900">
+            <div class="gallery-overlay">
+              <span class="gallery-item-title">Styling</span>
+              <span class="gallery-item-meta">Detalj · Finish</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Placeholder note for client -->
+        <p class="reveal" style="margin-top:var(--space-7);font-size:var(--fs-small);color:var(--c-ink-muted);border-top:var(--border-hair);padding-top:var(--space-5);">
+          <strong style="color:var(--c-ink-soft);">📌 Til klienten:</strong> Bildene ovenfor er Pexels-plassholderbilder. Erstatt disse med egne prosjektfoto for maksimal overbevisningskraft — særlig dette galleriet er det høyest prioriterte bildeslottet.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="cta-band" aria-labelledby="cta-prosjekter">
+      <div class="cta-band-inner reveal">
+        <span class="eyebrow">Klar til å starte?</span>
+        <h2 id="cta-prosjekter">Få et uforpliktende tilbud på ditt nye baderom</h2>
+        <p>Gratis befaring, skriftlig fastpris og en detaljert tidsplan før vi løfter en finger. Ingen overraskelser underveis.</p>
+        <a href="kontakt.html" class="btn btn-primary btn-lg">Bestill gratis befaring</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="images/logo.png" class="brand-logo" alt="Norsk Baderom" width="300" height="34"></a>
+        <p class="footer-blurb">Norsk Baderom leverer komplette baderomsløsninger med fokus på kvalitet, trygghet og håndverk du kan stole på — fra første befaring til ferdig bad.</p>
+        <div class="footer-contact">
+          <a href="tel:+47 51 00 00 00">+47 51 00 00 00</a>
+          <a href="mailto:post@norsk-baderom.no">post@norsk-baderom.no</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Tjenester</h3>
+        <nav class="footer-links">
+          <a href="tjenester/totalrenovering.html">Totalrenovering</a>
+          <a href="tjenester/rorleggertjenester.html">Rørleggertjenester</a>
+          <a href="tjenester/nybygg.html">Nybygg</a>
+        </nav>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Selskap</h3>
+        <nav class="footer-links">
+          <a href="prosjekter.html">Prosjekter</a>
+          <a href="karriere.html">Karriere</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2025 Norsk Baderom. Alle rettigheter forbeholdt.</p>
+      <p class="footer-legal">Org.nr. 928 472 619 — Forusbeen 14, Stavanger</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

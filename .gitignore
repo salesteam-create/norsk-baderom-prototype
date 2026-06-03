@@ -1,0 +1,19 @@
+# Editor / IDE
+.claude/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies (defensive — none used in this static site)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Original input materials (extracted contents live in files_extracted/)
+files.zip

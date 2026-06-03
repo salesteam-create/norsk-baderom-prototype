@@ -1,0 +1,157 @@
+/* ============================================================
+   NORSK BADEROM — DESIGN TOKENS
+   Aesthetic: BATHANA skin (editorial, warm, premium)
+              over Hudson skeleton (trust → services → process → proof → capture)
+   These tokens are the single source of truth. Do not introduce
+   colors, font sizes, or spacing values outside this file.
+   ============================================================ */
+
+/* ---- FONTS ----
+   Load in <head> before this file:
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+   Newsreader is variable optical-size: large headings should set font-optical-sizing:auto
+   so display sizes get the display cut, not the text cut.
+*/
+
+:root {
+  /* ---------- COLOR ---------- */
+  /* Canvas / surfaces */
+  --c-canvas:        #F4F0E9;
+  --c-surface:       #FBF9F5;
+  --c-surface-sink:  #ECE6DB;
+
+  /* Ink / text */
+  --c-ink:           #1F1B16;
+  --c-ink-soft:      #4A4239;
+  --c-ink-muted:     #8A7B68;
+  --c-hairline:      #D9D1C4;
+
+  /* Grounding tone — trust strips, footer, dark sections */
+  --c-espresso:      #2A2521;
+  --c-espresso-2:    #38322C;
+  --c-on-espresso:   #EDE6DA;
+  --c-on-espresso-muted: #B3A793;
+
+  /* Accent — CTAs and key emphasis ONLY. Use sparingly. */
+  --c-accent:        #B06A3C;
+  --c-accent-hover:  #97572E;
+  --c-accent-soft:   #E8D7C8;
+  --c-on-accent:     #FBF9F5;
+
+  /* States */
+  --c-focus:         #B06A3C;
+  --c-success:       #5A7350;
+  --c-error:         #9B4A3A;
+
+  /* ---------- TYPOGRAPHY ---------- */
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body:    "Figtree", -apple-system, "Segoe UI", sans-serif;
+
+  /* Fluid type scale (clamp: min @ 360px, max @ 1280px) */
+  --fs-display:   clamp(2.75rem, 1.4rem + 6vw, 5.25rem);
+  --fs-h1:        clamp(2.25rem, 1.4rem + 3.8vw, 3.5rem);
+  --fs-h2:        clamp(1.75rem, 1.2rem + 2.4vw, 2.75rem);
+  --fs-h3:        clamp(1.35rem, 1.1rem + 1.1vw, 1.75rem);
+  --fs-lead:      clamp(1.125rem, 1.05rem + 0.4vw, 1.375rem);
+  --fs-body:      1.0625rem;
+  --fs-small:     0.9375rem;
+  --fs-eyebrow:   0.8125rem;
+
+  --lh-display:   1.04;
+  --lh-heading:   1.12;
+  --lh-body:      1.62;
+
+  --ls-display:   -0.015em;
+  --ls-heading:   -0.01em;
+  --ls-eyebrow:   0.16em;
+
+  --fw-body:      400;
+  --fw-medium:    500;
+  --fw-semibold:  600;
+  --fw-display:   500;
+
+  --measure:      66ch;
+
+  /* ---------- SPACING (4px base) ---------- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.5rem;
+  --space-6:  2rem;
+  --space-7:  3rem;
+  --space-8:  4rem;
+  --space-9:  6rem;
+  --space-10: 8rem;
+  --space-11: 11rem;
+
+  --section-y: clamp(4rem, 2rem + 8vw, 8rem);
+
+  /* ---------- LAYOUT ---------- */
+  --container:       1280px;
+  --container-wide:  1480px;
+  --container-read:  720px;
+  --gutter:          clamp(1.25rem, 0.5rem + 3vw, 3rem);
+
+  /* ---------- RADII ---------- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* ---------- SHADOWS ---------- */
+  --shadow-sm: 0 1px 2px rgba(31,27,22,0.06);
+  --shadow-md: 0 8px 24px -12px rgba(31,27,22,0.18);
+  --shadow-lg: 0 24px 60px -24px rgba(31,27,22,0.28);
+
+  /* ---------- BORDERS ---------- */
+  --border-hair: 1px solid var(--c-hairline);
+
+  /* ---------- MOTION ---------- */
+  --ease-out:   cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out:cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:   160ms;
+  --dur-base:   280ms;
+  --dur-slow:   520ms;
+  --reveal-stagger: 90ms;
+
+  /* ---------- Z ---------- */
+  --z-header: 100;
+  --z-overlay: 200;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-base: 0ms; --dur-slow: 0ms; --reveal-stagger: 0ms; }
+}
+
+html { color-scheme: light; }
+body {
+  background: var(--c-canvas);
+  color: var(--c-ink-soft);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  font-weight: var(--fw-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  color: var(--c-ink);
+  font-weight: var(--fw-display);
+  line-height: var(--lh-heading);
+  letter-spacing: var(--ls-heading);
+}
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--fs-eyebrow);
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  font-weight: var(--fw-semibold);
+  color: var(--c-accent);
+}
+:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; }

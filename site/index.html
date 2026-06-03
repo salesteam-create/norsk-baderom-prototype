@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Norsk Baderom — Baderomsspesialist i Stavanger</title>
+  <meta name="description" content="Vi leverer komplette baderomsløsninger med fokus på kvalitet, trygghet og håndverk du kan stole på — fra første befaring til ferdig bad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-tokens.css?v=2">
+  <link rel="stylesheet" href="css/main.css?v=2">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Norsk Baderom — til forsiden">
+        <img src="images/logo.png" class="brand-logo" alt="Norsk Baderom" width="300" height="34">
+      </a>
+      <nav class="main-nav" aria-label="Hovedmeny">
+        <a href="index.html">Hjem</a>
+        <a href="tjenester.html">Tjenester</a>
+        <a href="prosjekter.html">Prosjekter</a>
+        <a href="karriere.html">Karriere</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+      <a href="kontakt.html" class="btn-header-cta">Bestill gratis befaring</a>
+      <button class="nav-toggle" aria-label="Åpne meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO — full-bleed cinematic video ========== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <!-- Local asset: save the cinematic clip as site/images/hero-video.mp4.
+           Poster falls back to a premium scandinavian bathroom while the video buffers. -->
+      <video class="hero-video" autoplay muted loop playsinline preload="auto"
+             poster="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=1800&h=1100&fit=crop&auto=format&q=80"
+             aria-hidden="true">
+        <source src="images/hero-video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <span class="eyebrow hero-eyebrow">Baderomsspesialist i Stavanger</span>
+        <h1 class="hero-headline" id="hero-heading">Et baderom bygget for å vare — og for å imponere</h1>
+        <p class="hero-subhead">Vi tar hånd om hele prosjektet, fra riving til siste flis. Én totalleverandør, faglærte håndverkere og en fast pris du kan stole på.</p>
+        <div class="hero-actions">
+          <a href="kontakt.html" class="btn btn-primary btn-lg">Bestill gratis befaring</a>
+          <a href="prosjekter.html" class="link-arrow">
+            Se prosjektene våre
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="stat-strip" aria-label="Nøkkeltall">
+          <div class="stat-item">
+            <span class="stat-value">3–5 uker</span>
+            <span class="stat-label">Normal byggetid</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Fastpris</span>
+            <span class="stat-label">Skriftlig, før oppstart</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Hele Norge</span>
+            <span class="stat-label">Med base i Stavanger</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TRUST STRIP ========== -->
+    <div class="trust-strip" aria-label="Våre løfter">
+      <div class="trust-strip-inner">
+        <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Gratis og uforpliktende befaring</span>
+        <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Skriftlig fastpris</span>
+        <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Faglærte håndverkere</span>
+        <span class="trust-item"><span class="trust-dot" aria-hidden="true"></span>Garanti på utført arbeid</span>
+      </div>
+    </div>
+
+    <!-- ========== INTRO SPLIT ========== -->
+    <section class="section" aria-labelledby="intro-heading">
+      <div class="container">
+        <div class="intro-split">
+          <div class="intro-image reveal">
+            <!-- Local asset: premium detail — brass freestanding tub filler, glossy black zellige, freestanding tub.
+                 Save the source image as site/images/intro-split.jpg (portrait 3:4 ideal).
+                 Fallback: relevant Scandinavian bathroom detail until the local file is in place. -->
+            <img
+              src="images/intro-split.jpg"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1513694203232-719a280e022f?w=700&h=950&fit=crop&auto=format&q=80';"
+              alt="Detalj fra premium baderomsprosjekt — messingarmatur, blanke svarte fliser og frittstående badekar"
+              loading="lazy"
+              width="700" height="950"
+            >
+          </div>
+          <div class="intro-text reveal reveal-delay-2">
+            <span class="eyebrow">Hvorfor Norsk Baderom</span>
+            <h2 id="intro-heading">Alt innen baderom, samlet hos én leverandør</h2>
+            <p>Vi leverer totalrenovering, oppussing, nybygg, rørleggertjenester, elektroarbeid og designrådgivning. Det betyr at du slipper å koordinere flere firmaer — vi tar ansvar for hele prosessen fra start til slutt, og du forholder deg til ett team og én tidsplan.</p>
+            <a href="tjenester.html" class="link-arrow">
+              Se våre tjenester
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES OVERVIEW (carousel) ========== -->
+    <section class="section section-sink" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="services-header reveal">
+          <div>
+            <span class="eyebrow">Våre tjenester</span>
+            <h2 id="services-heading">Det vi leverer</h2>
+          </div>
+          <p>Tre kjernetjenester, ett ansvar. Velg det du trenger — eller la oss ta hele prosjektet.</p>
+        </div>
+
+        <div class="services-carousel reveal" aria-roledescription="carousel" aria-label="Våre tjenester">
+          <div class="services-track-wrap">
+            <div class="services-track">
+
+              <article class="service-card">
+                <!-- Unsplash: completed totalrenovering — Scandinavian bathroom, oak vanity, stone tiles -->
+                <img class="service-card-bg" src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=900&h=720&fit=crop&auto=format&q=80" alt="" loading="lazy" width="900" height="720">
+                <div class="service-card-scrim" aria-hidden="true"></div>
+                <div class="service-card-content">
+                  <span class="service-card-label">Tjeneste 01</span>
+                  <div class="service-card-textwrap">
+                    <span class="service-card-title">Totalrenovering</span>
+                    <span class="service-card-blurb">Fra gammelt til nytt bad — komplett, forskriftsmessig og nøkkelferdig. Vi tar hele prosjektet fra riving til siste flis.</span>
+                  </div>
+                </div>
+                <a href="tjenester/totalrenovering.html" class="service-card-link" aria-label="Les mer om totalrenovering"></a>
+              </article>
+
+              <article class="service-card">
+                <!-- Unsplash: rørleggerarbeid — fixture installation, professional plumbing craftsmanship -->
+                <img class="service-card-bg" src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=900&h=720&fit=crop&auto=format&q=80" alt="" loading="lazy" width="900" height="720">
+                <div class="service-card-scrim" aria-hidden="true"></div>
+                <div class="service-card-content">
+                  <span class="service-card-label">Tjeneste 02</span>
+                  <div class="service-card-textwrap">
+                    <span class="service-card-title">Rørleggertjenester</span>
+                    <span class="service-card-blurb">Komplett rørarbeid utført av faglærte. Etter våtromsnormen, dokumentert og trygt — ett ansvar gjennom hele prosjektet.</span>
+                  </div>
+                </div>
+                <a href="tjenester/rorleggertjenester.html" class="service-card-link" aria-label="Les mer om rørleggertjenester"></a>
+              </article>
+
+              <article class="service-card">
+                <!-- Local asset: nybygg — Nordic spa-bath, oak-plank wall, black freestanding tub on river rocks.
+                     Save the source image as site/images/nybygg.jpg (portrait 4:5 ideal).
+                     Fallback: scandinavian new-build bathroom until the local file is in place. -->
+                <img class="service-card-bg" src="images/nybygg.jpg"
+                     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900&h=720&fit=crop&auto=format&q=80';"
+                     alt="" loading="lazy" width="900" height="1080">
+                <div class="service-card-scrim" aria-hidden="true"></div>
+                <div class="service-card-content">
+                  <span class="service-card-label">Tjeneste 03</span>
+                  <div class="service-card-textwrap">
+                    <span class="service-card-title">Nybygg</span>
+                    <span class="service-card-blurb">Baderom i nybygg og tilbygg, planlagt riktig fra grunnen av — membran, rør og el på plass før badet tar form.</span>
+                  </div>
+                </div>
+                <a href="tjenester/nybygg.html" class="service-card-link" aria-label="Les mer om baderom i nybygg"></a>
+              </article>
+
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <div class="carousel-progress" role="tablist" aria-label="Bla mellom tjenester"></div>
+            <div class="carousel-arrows">
+              <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Forrige tjeneste">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              </button>
+              <button class="carousel-arrow" type="button" data-carousel-next aria-label="Neste tjeneste">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY US (left intro / right list) ========== -->
+    <section class="section" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="why-split">
+          <div class="why-intro-block reveal">
+            <span class="eyebrow">Trygghet hele veien</span>
+            <h2 id="why-heading">Det homeowners bryr seg om — løst</h2>
+            <p>Vi har gjort baderomsbransjen enklere å navigere. Her er de fire tingene vi vet du vil ha — og hvordan vi leverer dem.</p>
+          </div>
+          <div class="why-list">
+            <div class="why-point reveal">
+              <span class="why-point-num" aria-hidden="true">01</span>
+              <div>
+                <h3>Fastpris, ingen overraskelser</h3>
+                <p>Du får et skriftlig, uforpliktende tilbud etter befaring. Prisen står — også når jobben er ferdig.</p>
+              </div>
+            </div>
+            <div class="why-point reveal reveal-delay-1">
+              <span class="why-point-num" aria-hidden="true">02</span>
+              <div>
+                <h3>Én fast prosjektleder</h3>
+                <p>Ett team følger deg fra start til slutt. Du slipper å jage flere firmaer for å få et bad.</p>
+              </div>
+            </div>
+            <div class="why-point reveal reveal-delay-2">
+              <span class="why-point-num" aria-hidden="true">03</span>
+              <div>
+                <h3>Forskriftsmessig utført</h3>
+                <p>Alt arbeid følger våtromsnormen og norske forskrifter. Du får sluttdokumentasjon på papir.</p>
+              </div>
+            </div>
+            <div class="why-point reveal reveal-delay-3">
+              <span class="why-point-num" aria-hidden="true">04</span>
+              <div>
+                <h3>Detaljert tidsplan</h3>
+                <p>De fleste baderom tar 3–5 uker. Du får planen før vi starter, og vi holder den.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROCESS (animated line + steps) ========== -->
+    <section class="section section-espresso" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="process-intro">
+          <span class="eyebrow">Slik jobber vi</span>
+          <h2 id="process-heading">Enkel prosess, tydelig fra dag én</h2>
+          <p>Fra første kontakt til ferdig bad — uten overraskelser underveis.</p>
+        </div>
+        <div class="process-track">
+          <div class="process-line" aria-hidden="true"></div>
+          <div class="process-steps">
+
+            <div class="process-step">
+              <span class="step-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+              </span>
+              <span class="step-label">Steg 01</span>
+              <h3 class="step-title">Gratis befaring</h3>
+              <p class="step-body">Vi kommer hjem til deg og blir kjent med prosjektet.</p>
+            </div>
+
+            <div class="process-step">
+              <span class="step-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>
+              </span>
+              <span class="step-label">Steg 02</span>
+              <h3 class="step-title">Skriftlig tilbud</h3>
+              <p class="step-body">Uforpliktende tilbud med fastpris og tidsplan.</p>
+            </div>
+
+            <div class="process-step">
+              <span class="step-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.5-5.5L15 5l4 4L8.5 19.5 3 21z"/><path d="M14 6l4 4"/></svg>
+              </span>
+              <span class="step-label">Steg 03</span>
+              <h3 class="step-title">Planlegging og design</h3>
+              <p class="step-body">Stil, planløsning og materialvalg som passer.</p>
+            </div>
+
+            <div class="process-step">
+              <span class="step-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6.3 6.3 2.6 2.6 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5 2.4-2.6z"/></svg>
+              </span>
+              <span class="step-label">Steg 04</span>
+              <h3 class="step-title">Vi bygger badet</h3>
+              <p class="step-body">Faglærte utfører jobben til avtalt pris og tid.</p>
+            </div>
+
+            <div class="process-step">
+              <span class="step-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M22 4L12 14l-3-3"/></svg>
+              </span>
+              <span class="step-label">Steg 05</span>
+              <h3 class="step-title">Overlevering</h3>
+              <p class="step-body">Ferdig bad, ryddet plass og full dokumentasjon.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS TEASER ========== -->
+    <section class="section" aria-labelledby="projects-teaser-heading">
+      <div class="container">
+        <div style="margin-bottom:var(--space-7);" class="reveal">
+          <span class="eyebrow">Prosjekter</span>
+          <h2 id="projects-teaser-heading" style="font-size:var(--fs-h2);">Bad vi har bygget</h2>
+        </div>
+        <!-- Unsplash: single-project narrative — wide overview, vanity, shower, mirror & lighting, tile detail -->
+        <div class="projects-teaser-grid">
+          <a href="prosjekter.html" class="project-thumb reveal">
+            <img src="https://images.unsplash.com/photo-1629079447777-1e605162dc8d?w=1000&h=1200&fit=crop&auto=format&q=80"
+                 alt="Nyrenovert nordisk hovedbad, oversiktsbilde av rommet" loading="lazy" width="1000" height="1200">
+          </a>
+          <a href="prosjekter.html" class="project-thumb reveal reveal-delay-1">
+            <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=700&h=560&fit=crop&auto=format&q=80"
+                 alt="Detalj av flytende oak-innredning og servant" loading="lazy" width="700" height="560">
+          </a>
+          <a href="prosjekter.html" class="project-thumb reveal reveal-delay-2">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=700&h=560&fit=crop&auto=format&q=80"
+                 alt="Walk-in dusj med store steinfliser og regndusj" loading="lazy" width="700" height="560">
+          </a>
+          <a href="prosjekter.html" class="project-thumb reveal reveal-delay-2">
+            <!-- Local asset: gallery-2.jpg (mirror & lighting detail). Fallback: safe bathroom. -->
+            <img src="images/gallery-2.jpg"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1620626011761-996317b8d101?w=700&h=560&fit=crop&auto=format&q=80';"
+                 alt="Speil og effektbelysning i nyrenovert bad" loading="lazy" width="700" height="560">
+          </a>
+          <a href="prosjekter.html" class="project-thumb reveal reveal-delay-3">
+            <!-- Local asset: gallery-1.jpg (tile / surface detail). Fallback: safe bathroom. -->
+            <img src="images/gallery-1.jpg"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1629079447777-1e605162dc8d?w=700&h=560&fit=crop&auto=format&q=80';"
+                 alt="Detalj av flisarbeid og overflatekvalitet" loading="lazy" width="700" height="560">
+          </a>
+        </div>
+        <div class="teaser-footer reveal">
+          <p>Et utvalg av baderom vi har levert i Stavanger-regionen. Se forskjellen, før og etter.</p>
+          <a href="prosjekter.html" class="btn btn-outline">Se alle prosjekter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIAL ========== -->
+    <section class="section section-sink" aria-label="Kundeomtale">
+      <div class="container">
+        <div class="testimonial-block reveal">
+          <blockquote class="testimonial-quote">
+            Vi fikk én pris, én plan og ett team å forholde oss til. Badet ble ferdig på tiden og resultatet overgikk forventningene.
+          </blockquote>
+          <p class="testimonial-attribution">
+            <strong>Anne og Lars Hagen</strong>
+            Totalrenovering, Hillevåg
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-cols">
+          <div class="reveal">
+            <span class="eyebrow">Ofte stilte spørsmål</span>
+            <h2 id="faq-heading">Det folk lurer på</h2>
+            <p style="margin-top:var(--space-4);color:var(--c-ink-muted);font-size:var(--fs-small);line-height:1.7;">Ikke funnet svaret du leter etter? <a href="kontakt.html" style="color:var(--c-accent);font-weight:600;">Ta kontakt med oss.</a></p>
+          </div>
+          <div class="faq-list reveal reveal-delay-1" role="list">
+            <div class="faq-item" role="listitem">
+              <button class="faq-trigger" type="button">
+                Hva leverer dere?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-body">
+                <div class="faq-body-inner">Vi leverer alt innen baderom: totalrenovering, oppussing, nybygg, rørleggertjenester, elektroarbeid og designrådgivning. Vi kan håndtere hele prosjektet fra start til slutt.</div>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button class="faq-trigger" type="button">
+                Tilbyr dere befaring?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-body">
+                <div class="faq-body-inner">Ja, vi tilbyr gratis og uforpliktende befaring. Under befaringen ser vi på løsninger, materialvalg og behov, slik at du får et realistisk tilbud uten overraskelser.</div>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button class="faq-trigger" type="button">
+                Hvor lang tid tar et baderom?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-body">
+                <div class="faq-body-inner">Tiden varierer etter størrelse og omfang, men de fleste baderom tar normalt 3–5 uker fra oppstart til ferdigstillelse. Du får alltid en detaljert tidsplan før arbeidet starter.</div>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button class="faq-trigger" type="button">
+                Hjelper dere med design?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-body">
+                <div class="faq-body-inner">Absolutt. Vi tilbyr både teknisk og estetisk planlegging. Rådgiverne våre hjelper deg med å finne riktig stil, planløsning og materialvalg som passer din bolig og budsjett.</div>
+              </div>
+            </div>
+            <div class="faq-item" role="listitem">
+              <button class="faq-trigger" type="button">
+                Hvor jobber dere?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-body">
+                <div class="faq-body-inner">Vi holder til i Stavanger, men tar oppdrag i store deler av Norge. Ta kontakt, så finner vi en løsning for ditt prosjekt.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA BAND ========== -->
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="cta-band-inner reveal">
+        <span class="eyebrow">Klar til å starte?</span>
+        <h2 id="cta-heading">Få et uforpliktende tilbud på ditt nye baderom</h2>
+        <p>Gratis befaring, skriftlig fastpris og en detaljert tidsplan før vi løfter en finger. Ingen overraskelser underveis.</p>
+        <a href="kontakt.html" class="btn btn-primary btn-lg">Bestill gratis befaring</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="Norsk Baderom">
+          <img src="images/logo.png" class="brand-logo" alt="Norsk Baderom" width="300" height="34">
+          </a>
+        <p class="footer-blurb">Norsk Baderom leverer komplette baderomsløsninger med fokus på kvalitet, trygghet og håndverk du kan stole på — fra første befaring til ferdig bad.</p>
+        <div class="footer-contact">
+          <a href="tel:+47 51 00 00 00">+47 51 00 00 00</a>
+          <a href="mailto:post@norsk-baderom.no">post@norsk-baderom.no</a>
+          <a href="#">Man–fre 07:00–15:30</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Tjenester</h3>
+        <nav class="footer-links" aria-label="Tjenesteliste">
+          <a href="tjenester/totalrenovering.html">Totalrenovering</a>
+          <a href="tjenester/rorleggertjenester.html">Rørleggertjenester</a>
+          <a href="tjenester/nybygg.html">Nybygg</a>
+        </nav>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Selskap</h3>
+        <nav class="footer-links" aria-label="Selskapssider">
+          <a href="prosjekter.html">Prosjekter</a>
+          <a href="karriere.html">Karriere</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2025 Norsk Baderom. Alle rettigheter forbeholdt.</p>
+      <p class="footer-legal">Org.nr. 928 472 619 — Forusbeen 14, Stavanger</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

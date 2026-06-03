@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "purpose": "Per-slot image guidance for the prototype build.",
+    "priority_order": [
+      "1. REAL client project photos (best, owned outright, most persuasive — request from client before the pitch).",
+      "2. Curated premium Pexels stock, flagged as placeholder in the pitch.",
+      "3. Last resort only: extracting from the current live site."
+    ],
+    "scraping_warning": "Extracting images from norsk-baderom.no is the weakest option. The current site is half-finished (lorem ipsum is live), so its imagery is likely the mediocre layer being replaced, and some assets may be licensed stock tied to the current site's usage rather than owned by the client. Do not make scraped images the backbone of a 'worth the upgrade' pitch. If used at all, treat as temporary and confirm rights with the client.",
+    "pexels_note": "Pexels is free for commercial use, no attribution required, but DO confirm the current Pexels license terms before any live deployment. Search terms below are starting points — pick warm, natural-light, neutral-palette images to match the espresso/terracotta/bone aesthetic. Avoid cold blue-grey 'showroom' shots.",
+    "art_direction": "Warm natural light, neutral and earthy tones, matte finishes, wood and stone textures, real lived-in bathrooms over sterile showrooms. Consistent temperature across all images so the gallery reads as one brand."
+  },
+
+  "slots": {
+    "home_hero": {
+      "page": "home",
+      "intent": "Editorial, full-bleed or large asymmetric hero image of a warm, premium finished bathroom.",
+      "prefer": "real_client_photo",
+      "pexels_search": ["luxury bathroom warm neutral", "modern bathroom natural light wood", "stone bathroom minimal"],
+      "ratio": "portrait or tall 4:5 for asymmetric hero; provide 1 high-res"
+    },
+    "home_intro_image": {
+      "page": "home",
+      "intent": "Detail or craftsmanship shot beside the intro text (tiling, tap, texture).",
+      "prefer": "real_client_photo",
+      "pexels_search": ["bathroom tile detail", "brass tap close up", "tiling craftsmanship"],
+      "ratio": "3:4"
+    },
+    "service_card_icons": {
+      "page": "home / services_index",
+      "intent": "Do NOT use generic icon trios. Use small cropped photographic thumbnails or a single line-mark per service.",
+      "prefer": "pexels_or_custom_linework",
+      "pexels_search": ["bathroom renovation", "plumbing work", "electrical bathroom", "interior design samples"]
+    },
+    "process_section": {
+      "page": "home",
+      "intent": "Optional single supporting image of work in progress / a team member.",
+      "prefer": "real_client_photo",
+      "pexels_search": ["bathroom renovation in progress", "craftsman working tiles"],
+      "ratio": "4:3"
+    },
+    "service_totalrenovering_hero": { "page": "service", "prefer": "real_client_photo", "pexels_search": ["full bathroom renovation warm", "new bathroom complete"], "ratio": "16:9 or 4:5" },
+    "service_oppussing_hero": { "page": "service", "prefer": "real_client_photo", "pexels_search": ["bathroom refresh vanity", "updated bathroom warm light"], "ratio": "16:9 or 4:5" },
+    "service_nybygg_hero": { "page": "service", "prefer": "real_client_photo", "pexels_search": ["new build bathroom", "bathroom under construction membrane"], "ratio": "16:9" },
+    "service_rorlegger_hero": { "page": "service", "prefer": "pexels", "pexels_search": ["plumbing pipes bathroom", "shower installation"], "ratio": "16:9" },
+    "service_elektro_hero": { "page": "service", "prefer": "pexels", "pexels_search": ["bathroom lighting warm", "underfloor heating cable"], "ratio": "16:9" },
+    "service_design_hero": { "page": "service", "prefer": "pexels", "pexels_search": ["tile material samples", "interior mood board bathroom"], "ratio": "16:9" },
+
+    "projects_gallery": {
+      "page": "projects",
+      "intent": "6+ project images, ideally before/after pairs. THIS IS THE HIGHEST-VALUE SLOT — push hardest for real client photos here.",
+      "prefer": "real_client_photo",
+      "count": "6-12",
+      "pexels_search": ["finished bathroom warm neutral", "spa bathroom freestanding tub", "wood vanity bathroom", "dark elegant bathroom brass", "minimal stone bathroom", "family bathroom natural"],
+      "ratio": "mixed (masonry grid): some 3:4, some 4:3"
+    },
+
+    "kontakt_image": { "page": "kontakt", "intent": "Calm, inviting bathroom or a warm workspace/team shot beside the form.", "prefer": "real_client_photo", "pexels_search": ["calm bathroom corner plant", "welcoming interior"], "ratio": "4:5" },
+    "karriere_image": { "page": "karriere", "intent": "Team / craftsmanship at work — human, not stocky.", "prefer": "real_client_photo", "pexels_search": ["construction team friendly", "craftsman portrait workshop"], "ratio": "16:9" },
+
+    "og_share_image": { "page": "global", "intent": "Social share / OG image — branded hero crop.", "prefer": "real_client_photo", "pexels_search": ["luxury bathroom warm"], "ratio": "1.91:1" }
+  }
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt — Bestill gratis befaring — Norsk Baderom</title>
+  <meta name="description" content="Kontakt Norsk Baderom for gratis befaring. Fortell oss om prosjektet ditt, så tar vi kontakt. Stavanger og store deler av Norge.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-tokens.css?v=2">
+  <link rel="stylesheet" href="css/main.css?v=2">
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Norsk Baderom — til forsiden">
+        <img src="images/logo.png" class="brand-logo" alt="Norsk Baderom" width="300" height="34">
+      </a>
+      <nav class="main-nav" aria-label="Hovedmeny">
+        <a href="index.html">Hjem</a>
+        <a href="tjenester.html">Tjenester</a>
+        <a href="prosjekter.html">Prosjekter</a>
+        <a href="karriere.html">Karriere</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+      <a href="kontakt.html" class="btn-header-cta">Bestill gratis befaring</a>
+      <button class="nav-toggle" aria-label="Åpne meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO — full-bleed cinematic -->
+    <section class="page-hero" aria-labelledby="kontakt-heading">
+      <!-- Unsplash: warm scandinavian residential exterior — sets the tone, not yet another bathroom -->
+      <img class="page-hero-bg" src="https://images.unsplash.com/photo-1448630360428-65456885c650?w=1800&h=1100&fit=crop&auto=format&q=80" alt="" loading="eager" width="1800" height="1100">
+      <div class="page-hero-scrim" aria-hidden="true"></div>
+      <div class="page-hero-inner">
+        <span class="eyebrow">Kontakt</span>
+        <h1 id="kontakt-heading">La oss ta en prat om badet ditt</h1>
+        <p>Gratis og uforpliktende befaring. Fortell oss om prosjektet, så tar vi kontakt.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM + DETAILS -->
+    <section class="section" aria-labelledby="kontakt-form-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div class="reveal">
+            <h2 id="kontakt-form-heading" style="font-size:var(--fs-h2);margin-bottom:var(--space-7);">Bestill befaring</h2>
+            <form action="#" method="post" novalidate>
+              <div class="form-group">
+                <label for="navn">Navn <span aria-hidden="true" style="color:var(--c-accent);">*</span></label>
+                <input type="text" id="navn" name="navn" autocomplete="name" required placeholder="Ditt fulle navn">
+              </div>
+              <div class="form-group">
+                <label for="telefon">Telefon <span aria-hidden="true" style="color:var(--c-accent);">*</span></label>
+                <input type="tel" id="telefon" name="telefon" autocomplete="tel" required placeholder="+47 000 00 000">
+              </div>
+              <div class="form-group">
+                <label for="epost">E-post <span aria-hidden="true" style="color:var(--c-accent);">*</span></label>
+                <input type="email" id="epost" name="epost" autocomplete="email" required placeholder="din@epost.no">
+              </div>
+              <div class="form-group">
+                <label for="type">Hva gjelder det?</label>
+                <select id="type" name="type">
+                  <option value="">Velg tjeneste…</option>
+                  <option value="totalrenovering">Totalrenovering</option>
+                  <option value="rorleggertjenester">Rørleggertjenester</option>
+                  <option value="nybygg">Nybygg</option>
+                  <option value="annet">Annet</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="melding">Fortell oss om prosjektet</label>
+                <textarea id="melding" name="melding" placeholder="Beskriv badet, hva du ønsker å endre, og eventuelle spørsmål…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Send forespørsel</button>
+              <p class="form-privacy">Vi bruker opplysningene kun til å kontakte deg om prosjektet ditt.</p>
+            </form>
+          </div>
+
+          <div class="contact-card reveal reveal-delay-2">
+            <h2>Norsk Baderom</h2>
+            <div class="contact-detail">
+              <span class="contact-detail-label">Besøk oss</span>
+              <p class="contact-detail-value">Forusbeen 14<br>Stavanger</p>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-label">Ring oss</span>
+              <p class="contact-detail-value"><a href="tel:+47 51 00 00 00">+47 51 00 00 00</a></p>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-label">Send e-post</span>
+              <p class="contact-detail-value"><a href="mailto:post@norsk-baderom.no">post@norsk-baderom.no</a></p>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-label">Åpningstider</span>
+              <p class="contact-detail-value">Man–fre 07:00–15:30</p>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-label">Organisasjonsnummer</span>
+              <p class="contact-detail-value">Org.nr. 928 472 619</p>
+            </div>
+
+            <div style="margin-top:var(--space-5);border-radius:var(--radius-md);overflow:hidden;aspect-ratio:16/9;background:var(--c-surface);border:var(--border-hair);">
+              <iframe
+                src="https://maps.google.com/maps?q=Forusbeen%2014%2C%204033%20Stavanger&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                width="100%" height="100%" style="border:0;display:block;" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" title="Norsk Baderom — Forusbeen 14, Stavanger"></iframe>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><img src="images/logo.png" class="brand-logo" alt="Norsk Baderom" width="300" height="34"></a>
+        <p class="footer-blurb">Norsk Baderom leverer komplette baderomsløsninger med fokus på kvalitet, trygghet og håndverk du kan stole på — fra første befaring til ferdig bad.</p>
+        <div class="footer-contact">
+          <a href="tel:+47 51 00 00 00">+47 51 00 00 00</a>
+          <a href="mailto:post@norsk-baderom.no">post@norsk-baderom.no</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Tjenester</h3>
+        <nav class="footer-links">
+          <a href="tjenester/totalrenovering.html">Totalrenovering</a>
+          <a href="tjenester/rorleggertjenester.html">Rørleggertjenester</a>
+          <a href="tjenester/nybygg.html">Nybygg</a>
+        </nav>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Selskap</h3>
+        <nav class="footer-links">
+          <a href="prosjekter.html">Prosjekter</a>
+          <a href="karriere.html">Karriere</a>
+          <a href="kontakt.html">Kontakt</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2025 Norsk Baderom. Alle rettigheter forbeholdt.</p>
+      <p class="footer-legal">Org.nr. 928 472 619 — Forusbeen 14, Stavanger</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+{
+  "_meta": {
+    "language": "nb-NO (Bokmål)",
+    "note": "Pitch-grade copy reusing the real, usable content from the current site (service list, FAQ, USPs) rewritten and expanded. Have a native Norwegian speaker proofread before anything goes live. Replace bracketed placeholders [..] with real client data.",
+    "company": "Norsk Baderom",
+    "base": "Stavanger — tar oppdrag i store deler av Norge"
+  },
+
+  "global": {
+    "brand": "Norsk Baderom",
+    "tagline": "Baderomsspesialist i Stavanger",
+    "nav": [
+      { "label": "Hjem", "href": "/" },
+      { "label": "Tjenester", "href": "/tjenester" },
+      { "label": "Prosjekter", "href": "/prosjekter" },
+      { "label": "Karriere", "href": "/karriere" },
+      { "label": "Kontakt", "href": "/kontakt" }
+    ],
+    "cta_primary": "Bestill gratis befaring",
+    "cta_secondary": "Se våre tjenester",
+    "phone": "[Telefonnummer]",
+    "email": "[post@norsk-baderom.no]",
+    "address": "[Gateadresse], Stavanger",
+    "hours": "Man–fre 07:00–15:30",
+    "org": "Org.nr. [000 000 000]",
+    "cta_band": {
+      "eyebrow": "Klar til å starte?",
+      "heading": "Få et uforpliktende tilbud på ditt nye baderom",
+      "body": "Gratis befaring, skriftlig fastpris og en detaljert tidsplan før vi løfter en finger. Ingen overraskelser underveis.",
+      "button": "Bestill gratis befaring"
+    },
+    "footer": {
+      "blurb": "Norsk Baderom leverer komplette baderomsløsninger med fokus på kvalitet, trygghet og håndverk du kan stole på — fra første befaring til ferdig bad.",
+      "columns": [
+        { "title": "Tjenester", "links": ["Totalrenovering", "Oppussing", "Nybygg", "Rørleggertjenester", "Elektroarbeid", "Designrådgivning"] },
+        { "title": "Selskap", "links": ["Prosjekter", "Karriere", "Kontakt"] }
+      ],
+      "legal": "© [år] Norsk Baderom. Alle rettigheter forbeholdt."
+    }
+  },
+
+  "home": {
+    "hero": {
+      "eyebrow": "Baderomsspesialist i Stavanger",
+      "headline": "Et baderom bygget for å vare — og for å imponere",
+      "subhead": "Vi tar hånd om hele prosjektet, fra riving til siste flis. Én totalleverandør, faglærte håndverkere og en fast pris du kan stole på.",
+      "cta_primary": "Bestill gratis befaring",
+      "cta_secondary": "Se prosjektene våre",
+      "stat_strip": [
+        { "value": "3–5 uker", "label": "Normal byggetid" },
+        { "value": "Fastpris", "label": "Skriftlig, før oppstart" },
+        { "value": "Hele Norge", "label": "Med base i Stavanger" }
+      ]
+    },
+    "trust_strip": [
+      "Gratis og uforpliktende befaring",
+      "Skriftlig fastpris",
+      "Faglærte håndverkere",
+      "Garanti på utført arbeid"
+    ],
+    "intro": {
+      "eyebrow": "Hvorfor Norsk Baderom",
+      "heading": "Alt innen baderom, samlet hos én leverandør",
+      "body": "Vi leverer totalrenovering, oppussing, nybygg, rørleggertjenester, elektroarbeid og designrådgivning. Det betyr at du slipper å koordinere flere firmaer — vi tar ansvar for hele prosessen fra start til slutt, og du forholder deg til ett team og én tidsplan."
+    },
+    "services_overview": {
+      "eyebrow": "Våre tjenester",
+      "heading": "Det vi leverer",
+      "body": "Seks tjenester, ett ansvar. Velg det du trenger — eller la oss ta hele prosjektet.",
+      "items": [
+        { "title": "Totalrenovering", "blurb": "Fra gammelt til nytt bad — komplett, forskriftsmessig og nøkkelferdig.", "href": "/tjenester/totalrenovering" },
+        { "title": "Oppussing", "blurb": "Et friskere uttrykk uten full riving. Smarte oppgraderinger med stor effekt.", "href": "/tjenester/oppussing" },
+        { "title": "Nybygg", "blurb": "Baderom i nybygg og tilbygg, planlagt riktig fra grunnen av.", "href": "/tjenester/nybygg" },
+        { "title": "Rørleggertjenester", "blurb": "Komplett rørarbeid utført av faglærte — trygt og etter våtromsnormen.", "href": "/tjenester/rorleggertjenester" },
+        { "title": "Elektroarbeid", "blurb": "Varmekabler, belysning og el-anlegg, levert av sertifiserte fagfolk.", "href": "/tjenester/elektroarbeid" },
+        { "title": "Designrådgivning", "blurb": "Teknisk og estetisk planlegging — stil, planløsning og materialvalg.", "href": "/tjenester/designraadgivning" }
+      ]
+    },
+    "why": {
+      "eyebrow": "Trygghet hele veien",
+      "heading": "Det homeowners bryr seg om — løst",
+      "points": [
+        { "title": "Fastpris, ingen overraskelser", "body": "Du får et skriftlig, uforpliktende tilbud etter befaring. Prisen står — også når jobben er ferdig." },
+        { "title": "Én fast prosjektleder", "body": "Ett team følger deg fra start til slutt. Du slipper å jage flere firmaer for å få et bad." },
+        { "title": "Forskriftsmessig utført", "body": "Alt arbeid følger våtromsnormen og norske forskrifter. Du får sluttdokumentasjon på papir." },
+        { "title": "Detaljert tidsplan", "body": "De fleste baderom tar 3–5 uker. Du får planen før vi starter, og vi holder den." }
+      ]
+    },
+    "process": {
+      "eyebrow": "Slik jobber vi",
+      "heading": "Enkel prosess, tydelig fra dag én",
+      "steps": [
+        { "no": "01", "title": "Gratis befaring", "body": "Vi kommer hjem til deg, ser på løsninger og behov, og blir kjent med prosjektet." },
+        { "no": "02", "title": "Skriftlig tilbud", "body": "Du får et uforpliktende tilbud med fastpris og en detaljert tidsplan." },
+        { "no": "03", "title": "Planlegging og design", "body": "Vi hjelper deg med stil, planløsning og materialvalg som passer bolig og budsjett." },
+        { "no": "04", "title": "Vi bygger badet", "body": "Faglærte håndverkere utfører jobben til avtalt pris og tid — alt samlet hos oss." },
+        { "no": "05", "title": "Overlevering", "body": "Ferdig bad, ryddet plass og full sluttdokumentasjon." }
+      ]
+    },
+    "projects_teaser": {
+      "eyebrow": "Prosjekter",
+      "heading": "Bad vi har bygget",
+      "body": "Et utvalg av baderom vi har levert i Stavanger-regionen. Se forskjellen, før og etter.",
+      "cta": "Se alle prosjekter"
+    },
+    "testimonial": {
+      "quote": "Vi fikk én pris, én plan og ett team å forholde oss til. Badet ble ferdig på tiden og resultatet overgikk forventningene.",
+      "name": "[Kundenavn]",
+      "detail": "Totalrenovering, [sted]"
+    },
+    "faq": {
+      "eyebrow": "Ofte stilte spørsmål",
+      "heading": "Det folk lurer på",
+      "items": [
+        { "q": "Hva leverer dere?", "a": "Vi leverer alt innen baderom: totalrenovering, oppussing, nybygg, rørleggertjenester, elektroarbeid og designrådgivning. Vi kan håndtere hele prosjektet fra start til slutt." },
+        { "q": "Tilbyr dere befaring?", "a": "Ja, vi tilbyr gratis og uforpliktende befaring. Under befaringen ser vi på løsninger, materialvalg og behov, slik at du får et realistisk tilbud uten overraskelser." },
+        { "q": "Hvor lang tid tar et baderom?", "a": "Tiden varierer etter størrelse og omfang, men de fleste baderom tar normalt 3–5 uker fra oppstart til ferdigstillelse. Du får alltid en detaljert tidsplan før arbeidet starter." },
+        { "q": "Hjelper dere med design?", "a": "Absolutt. Vi tilbyr både teknisk og estetisk planlegging. Rådgiverne våre hjelper deg med å finne riktig stil, planløsning og materialvalg som passer din bolig og budsjett." },
+        { "q": "Hvor jobber dere?", "a": "Vi holder til i Stavanger, men tar oppdrag i store deler av Norge. Ta kontakt, så finner vi en løsning for ditt prosjekt." }
+      ]
+    }
+  },
+
+  "services_index": {
+    "hero": {
+      "eyebrow": "Tjenester",
+      "headline": "Alt innen baderom — fra én leverandør",
+      "subhead": "Velg tjenesten du trenger, eller la oss ta hele prosjektet som totalentreprenør."
+    },
+    "intro": "Uansett om du skal rive alt og starte på nytt, friske opp det du har, eller bygge bad i et nybygg — vi har faget og folkene til å levere. Her er det vi gjør.",
+    "services": [
+      { "key": "totalrenovering", "title": "Totalrenovering", "blurb": "Komplett, nøkkelferdig baderom — fra riving til siste flis." },
+      { "key": "oppussing", "title": "Oppussing", "blurb": "Smartere oppgraderinger uten full riving." },
+      { "key": "nybygg", "title": "Nybygg", "blurb": "Baderom planlagt riktig fra grunnen av." },
+      { "key": "rorleggertjenester", "title": "Rørleggertjenester", "blurb": "Komplett rørarbeid etter våtromsnormen." },
+      { "key": "elektroarbeid", "title": "Elektroarbeid", "blurb": "Varmekabler, belysning og el-anlegg." },
+      { "key": "designraadgivning", "title": "Designrådgivning", "blurb": "Teknisk og estetisk planlegging." }
+    ]
+  },
+
+  "service_pages": {
+    "totalrenovering": {
+      "_flagship": true,
+      "hero": {
+        "eyebrow": "Tjeneste",
+        "headline": "Totalrenovering av baderom",
+        "subhead": "Fra slitt og utdatert til et bad du gleder deg til å bruke. Vi tar hele jobben — riving, rør, el, membran, flis og montering — til én fast pris."
+      },
+      "intro": "En totalrenovering er det største løftet et bad kan få. Vi river ned til konstruksjon, bygger opp etter våtromsnormen og leverer et nøkkelferdig baderom. Du forholder deg til ett team og én tidsplan, og vi koordinerer alle fag underveis.",
+      "includes": {
+        "heading": "Hva som er inkludert",
+        "items": [
+          "Riving og avfallshåndtering",
+          "Grunnarbeid og oppbygging av fall",
+          "Membran etter våtromsnormen",
+          "Komplett rørarbeid",
+          "Elektro, varmekabler og belysning",
+          "Flislegging av gulv og vegg",
+          "Montering av innredning, sanitær og armatur",
+          "Sluttkontroll og dokumentasjon"
+        ]
+      },
+      "benefits": {
+        "heading": "Hvorfor totalrenovere hos oss",
+        "items": [
+          { "title": "Én totalleverandør", "body": "Alle fag samlet hos oss. Du slipper å koordinere rørlegger, elektriker og flislegger selv." },
+          { "title": "Fast pris", "body": "Skriftlig tilbud etter befaring. Prisen står gjennom hele prosjektet." },
+          { "title": "Verdiøkning", "body": "Et nytt, forskriftsmessig bad er en av de tryggeste investeringene du gjør i boligen." }
+        ]
+      },
+      "timeline_note": "De fleste totalrenoveringer tar 3–5 uker fra oppstart til ferdigstillelse. Du får en detaljert tidsplan før vi starter.",
+      "local_seo_slot": "Vi utfører totalrenovering av baderom i Stavanger, Sandnes, Sola, Randaberg og resten av regionen — og tar større oppdrag i store deler av Norge.",
+      "cta": "Bestill gratis befaring"
+    },
+    "oppussing": {
+      "_flagship": true,
+      "hero": {
+        "eyebrow": "Tjeneste",
+        "headline": "Oppussing av baderom",
+        "subhead": "Et friskere bad uten å rive alt. Vi oppgraderer det som teller — overflater, innredning og detaljer — med stor effekt for pengene."
+      },
+      "intro": "Ikke alle bad trenger full renovering. Hvis konstruksjonen og membranen er i orden, kan vi gi badet et helt nytt uttrykk med målrettede oppgraderinger. Vi hjelper deg å vurdere hva som er verdt å bytte — og hva du trygt kan beholde.",
+      "includes": {
+        "heading": "Typiske oppgraderinger",
+        "items": [
+          "Ny innredning og servant",
+          "Nye armaturer og dusjløsning",
+          "Maling og overflatebehandling",
+          "Ny belysning",
+          "Bytte av sanitærutstyr",
+          "Mindre flis- og fugearbeid"
+        ]
+      },
+      "benefits": {
+        "heading": "Hvorfor pusse opp",
+        "items": [
+          { "title": "Rask gevinst", "body": "Kortere prosjekt, lavere kostnad og merkbart løft i hverdagen." },
+          { "title": "Ærlig rådgivning", "body": "Vi sier fra hvis en oppussing ikke holder — og når en totalrenovering faktisk lønner seg." },
+          { "title": "Faglært utførelse", "body": "Selv mindre jobber gjøres riktig, av folk som kan faget." }
+        ]
+      },
+      "timeline_note": "Oppussing tar normalt kortere tid enn en totalrenovering. Du får en konkret tidsplan etter befaring.",
+      "local_seo_slot": "Vi pusser opp baderom i Stavanger og omegn, og tar oppdrag i store deler av Norge.",
+      "cta": "Bestill gratis befaring"
+    },
+    "nybygg": {
+      "_flagship": false,
+      "hero": { "eyebrow": "Tjeneste", "headline": "Baderom i nybygg", "subhead": "Riktig planlagt fra grunnen av — membran, rør og el på plass før badet tar form." },
+      "intro": "Bygger du nytt? Vi leverer komplette baderomsløsninger i nybygg og tilbygg, planlagt sammen med deg eller din entreprenør. Riktig oppbygging fra start gir et bad som holder i mange tiår.",
+      "includes": { "heading": "Hva vi leverer", "items": ["Membran og fall etter våtromsnormen", "Komplett rørarbeid", "Elektro og varmekabler", "Flislegging", "Montering av innredning og sanitær"] },
+      "benefits": { "heading": "Fordeler", "items": [
+        { "title": "Planlagt riktig", "body": "Vi tenker drenering, fall og føringsveier før noe bygges." },
+        { "title": "Samkjørt med byggeprosessen", "body": "Vi tilpasser oss fremdriften på resten av nybygget." }
+      ] },
+      "timeline_note": "Tidsplan avtales ut fra fremdriften i nybygget.",
+      "local_seo_slot": "Baderom i nybygg i Stavanger-regionen og store deler av Norge.",
+      "cta": "Bestill gratis befaring"
+    },
+    "rorleggertjenester": {
+      "_flagship": false,
+      "hero": { "eyebrow": "Tjeneste", "headline": "Rørleggertjenester", "subhead": "Komplett rørarbeid utført av faglærte — trygt, forskriftsmessig og dokumentert." },
+      "intro": "Rør er hjertet i et baderom. Vi leverer alt fra nye føringsveier og sanitærmontering til komplette røranlegg, alltid etter gjeldende forskrifter.",
+      "includes": { "heading": "Hva vi gjør", "items": ["Nye føringsveier og rør-i-rør", "Montering av sanitær og armatur", "Varmtvannsbereder", "Lekkasjesikring", "Feilsøking og utbedring"] },
+      "benefits": { "heading": "Fordeler", "items": [
+        { "title": "Faglært og sertifisert", "body": "Arbeidet utføres av folk med rett kompetanse." },
+        { "title": "Del av helheten", "body": "Rørarbeidet henger sammen med resten av baderomsprosjektet — én leverandør, ett ansvar." }
+      ] },
+      "timeline_note": "Omfang og tid avklares ved befaring.",
+      "local_seo_slot": "Rørleggertjenester i Stavanger og omegn.",
+      "cta": "Bestill gratis befaring"
+    },
+    "elektroarbeid": {
+      "_flagship": false,
+      "hero": { "eyebrow": "Tjeneste", "headline": "Elektroarbeid", "subhead": "Varmekabler, belysning og el-anlegg levert av sertifiserte fagfolk." },
+      "intro": "Et godt bad er også godt opplyst og behagelig å gå på. Vi leverer elektroarbeidet som hører til en baderomsrenovering — trygt og etter forskrift.",
+      "includes": { "heading": "Hva vi gjør", "items": ["Varmekabler i gulv", "Belysning og spotter", "Stikk og kursopplegg", "Styring og tidsur", "Dokumentasjon av el-anlegg"] },
+      "benefits": { "heading": "Fordeler", "items": [
+        { "title": "Sertifisert utførelse", "body": "El-arbeid skal gjøres riktig. Vi leverer dokumentasjon på alt." },
+        { "title": "Samlet med resten", "body": "Koordinert med rør, flis og montering i samme prosjekt." }
+      ] },
+      "timeline_note": "Avklares ved befaring.",
+      "local_seo_slot": "Elektroarbeid på baderom i Stavanger-regionen.",
+      "cta": "Bestill gratis befaring"
+    },
+    "designraadgivning": {
+      "_flagship": false,
+      "hero": { "eyebrow": "Tjeneste", "headline": "Designrådgivning", "subhead": "Teknisk og estetisk planlegging — stil, planløsning og materialvalg som passer din bolig og budsjett." },
+      "intro": "Det er lett å bli overveldet av valg. Rådgiverne våre hjelper deg å lande en helhet — fra planløsning og fliser til armatur og lys — som ser bra ut og fungerer i praksis.",
+      "includes": { "heading": "Hva du får hjelp med", "items": ["Planløsning og soneinndeling", "Stil og fargepalett", "Material- og flisvalg", "Belysningsplan", "Budsjettilpasning"] },
+      "benefits": { "heading": "Fordeler", "items": [
+        { "title": "Teknikk og estetikk", "body": "Vi tenker både hvordan det ser ut og hvordan det fungerer over tid." },
+        { "title": "Tilpasset deg", "body": "Råd som passer din bolig, din stil og ditt budsjett." }
+      ] },
+      "timeline_note": "Rådgivning skjer i forkant av prosjektet, ofte i forbindelse med befaring.",
+      "local_seo_slot": "Designrådgivning for baderom i Stavanger og omegn.",
+      "cta": "Bestill gratis befaring"
+    }
+  },
+
+  "projects": {
+    "hero": {
+      "eyebrow": "Prosjekter",
+      "headline": "Bad vi har bygget",
+      "subhead": "Et utvalg baderom vi har levert. Bla gjennom før og etter, og se håndverket på nært hold."
+    },
+    "intro": "Vi er stolte av jobbene våre. Her er noen av baderommene vi har renovert og bygget i Stavanger-regionen.",
+    "filters": ["Alle", "Totalrenovering", "Oppussing", "Nybygg"],
+    "items": [
+      { "title": "Lyst og rolig hovedbad", "type": "Totalrenovering", "location": "[Sted]", "summary": "Full renovering med store fliser, nedfelt belysning og varmekabler." },
+      { "title": "Kompakt bad med stor effekt", "type": "Oppussing", "location": "[Sted]", "summary": "Ny innredning, dusjløsning og belysning — uten full riving." },
+      { "title": "Baderom i nybygg", "type": "Nybygg", "location": "[Sted]", "summary": "Planlagt fra grunnen med skjult sisterne og romslig dusjsone." },
+      { "title": "Varmt og naturlig familiebad", "type": "Totalrenovering", "location": "[Sted]", "summary": "Trevarme toner, matte fliser og god lagringsplass." },
+      { "title": "Elegant gjestebad", "type": "Oppussing", "location": "[Sted]", "summary": "Mørk palett, messingdetaljer og effektbelysning." },
+      { "title": "Spa-inspirert masterbad", "type": "Totalrenovering", "location": "[Sted]", "summary": "Frittstående kar, regndusj og gjennomgående steinlook." }
+    ],
+    "note": "Bildene bør være kundens egne prosjektbilder. Se image-manifest.json."
+  },
+
+  "kontakt": {
+    "hero": {
+      "eyebrow": "Kontakt",
+      "headline": "La oss ta en prat om badet ditt",
+      "subhead": "Gratis og uforpliktende befaring. Fortell oss om prosjektet, så tar vi kontakt."
+    },
+    "form": {
+      "fields": [
+        { "name": "navn", "label": "Navn", "type": "text", "required": true },
+        { "name": "telefon", "label": "Telefon", "type": "tel", "required": true },
+        { "name": "epost", "label": "E-post", "type": "email", "required": true },
+        { "name": "type", "label": "Hva gjelder det?", "type": "select", "options": ["Totalrenovering", "Oppussing", "Nybygg", "Rørleggertjenester", "Elektroarbeid", "Designrådgivning", "Annet"] },
+        { "name": "melding", "label": "Fortell oss om prosjektet", "type": "textarea", "required": false }
+      ],
+      "submit": "Send forespørsel",
+      "privacy_note": "Vi bruker opplysningene kun til å kontakte deg om prosjektet ditt."
+    },
+    "details": {
+      "heading": "Norsk Baderom",
+      "address_label": "Besøk oss",
+      "address": "[Gateadresse], Stavanger",
+      "phone_label": "Ring oss",
+      "phone": "[Telefonnummer]",
+      "email_label": "Send e-post",
+      "email": "[post@norsk-baderom.no]",
+      "hours_label": "Åpningstider",
+      "hours": "Man–fre 07:00–15:30"
+    }
+  },
+
+  "karriere": {
+    "hero": {
+      "eyebrow": "Karriere",
+      "headline": "Bli med på laget",
+      "subhead": "Vi ser alltid etter dyktige fagfolk som tar håndverk og kundeopplevelse på alvor."
+    },
+    "intro": "Hos Norsk Baderom jobber du i et team som tar ansvar for hele prosjektet og er stolt av resultatet. Vi tror på god opplæring, ryddige arbeidsforhold og rom for å vokse.",
+    "values": [
+      { "title": "Håndverk i sentrum", "body": "Vi gjør jobben riktig, ikke raskt og slurvete." },
+      { "title": "Trygge rammer", "body": "Faste team, tydelige planer og ordnede forhold." },
+      { "title": "Rom til å vokse", "body": "Vi heier på fagbrev, kurs og videreutvikling." }
+    ],
+    "openings_heading": "Ledige stillinger",
+    "openings": [
+      { "title": "Flislegger", "type": "Fast / heltid", "location": "Stavanger" },
+      { "title": "Rørlegger", "type": "Fast / heltid", "location": "Stavanger" },
+      { "title": "Tømrer (våtrom)", "type": "Fast / heltid", "location": "Stavanger" }
+    ],
+    "open_application": {
+      "heading": "Ingen passende stilling?",
+      "body": "Vi tar gjerne imot åpne søknader fra dyktige fagfolk. Send oss noen ord om deg selv.",
+      "cta": "Send åpen søknad"
+    }
+  }
+}
